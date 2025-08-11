@@ -1,0 +1,230 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #d3bfbf;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  width: 100%;
+  height: 100vh;
+  box-sizing: border-box;
+  color: white;
+  font-size: 15px;
+}
+header {
+  background-image: url(header.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 90px;
+  position: sticky;
+  z-index: 999;
+  width: 100%;
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 18px;
+  line-height: 18px;
+  color: white;
+  padding: 20px;
+}
+#check {
+  display: none;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+.logo h2 a {
+  color: white;
+  text-decoration: none;
+}
+.logo img {
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+ul {
+  display: flex;
+  gap: 20px;
+}
+ul li {
+  list-style: none;
+}
+ul li a {
+  color: white;
+  opacity: 90%;
+  padding: 10px;
+  text-decoration: none;
+  font-weight: bolder;
+  transition: all 0.5s ease;
+  padding: 10px;
+}
+ul li a:hover {
+  background-color: #d3bfbf;
+  opacity: 100%;
+}
+ul li .active{
+    background-color: #d3bfbf;
+
+}
+
+.checkBtn {
+  display: none;
+}
+
+.nav-link {
+  position: relative;         
+  display: inline-block;
+  color: #333;
+  text-decoration: none;
+  font-size: 18px;
+  padding: 10px 0;
+}
+main{
+  text-align: center;
+  color: #333;
+  /* height: 100vh; */
+  width: 100%;
+}
+.set1, .set2, .set3{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+}
+.set1 h2, .set2 h2{
+  margin-bottom: 5px;
+}
+
+.set1 p, .set2 p, .set3 p{
+  color: brown;
+  cursor: pointer;
+  font-size: 20px;
+}
+/* .set1 p:hover{
+  font-size: large;
+} */
+.set1 .div1{
+    background-image: url(charlota-blunarova-r5xHI_H44aM-unsplash.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 900px;
+    height: 350px;
+    border-radius: 5px;
+    border: 2px solid brown;
+    cursor: pointer;
+    transition: all 0.5s ease-in-out;
+}
+.set1 .div1:hover{
+  transform: translateY(7px);
+}
+.set3 .div1{
+    background-image: url(marcus-santos-xw5cQNbky5A-unsplash.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 900px;
+    height: 500px;
+    border-radius: 5px;
+    border: 2px solid brown;
+    cursor: pointer;
+    transition: all 0.5s ease-in-out;
+
+}
+.set2 .div1{
+  background-image: url(marjan-sadeghi-TrQFdQ2awP8-unsplash.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 900px;
+    height: 350px;
+    border-radius: 5px;
+    border: 2px solid brown;
+    cursor: pointer;
+    transition: all 0.5s ease-in-out;
+
+}
+.set2 .div1:hover{
+  transform: translateY(7px);
+}
+.set3 .div1:hover{
+  transform: translateY(7px);
+}
+footer{
+    background-color: black;
+    padding: 20px;
+    text-align: center;
+}
+
+
+@media (max-width: 481px) {
+  .links ul {
+    flex-direction: column;
+    gap: 50px;
+  }
+
+  .links {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    background-color: #c19a6b;
+    top: 90px;
+    left: -100%;
+    transition: all 0.5s ease;
+  }
+ 
+  ul li a {
+    text-align: center;
+    display: block;
+  }
+  .fa-bars{
+    color: rgb(111, 19, 19);
+    font-size: 18px;
+    font-weight: bolder;
+    cursor: pointer;
+    
+  }
+  .checkBtn{
+    display: flex;
+    
+  }
+  #check:checked ~ .links{
+    left: 0;
+  }
+  .set1 h1{
+    font-size: 17px;
+}
+.set1 p{
+    font-size: 13px;
+}
+.set1 .div1{
+  width: 300px;
+  height: 300px;
+  }
+.set2 .div1{
+  width: 300px;
+  height: 300px;
+  }
+  .set2 h2{
+    font-size: 19px;
+  }
+  .set3 .div1{
+    width: 300px;
+    height: 300px;
+  }
+  .set3 h2{
+    font-size: 19px;
+  }
+  .set1 p, .set2 p, .set3 p{
+    /* color: yellow; */
+    font-size: 15px;
+  }
+
+
+}
+
